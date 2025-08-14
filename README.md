@@ -3,9 +3,9 @@
 [![X](https://img.shields.io/badge/X-%40PeterVCarragher-222222.svg)](https://x.com/PeterVCarragher)
 
 I maintain and contribute to several repositories focused on developing tools and models for responsible information systems:
-- **Detection-and-Discovery-of-Misinformation-Sources** – Classifier development using SEO and webgraph data :contentReference[oaicite:14]{index=14}.
-- **Misinformation-Resilient-Search-Rankings** – Designing search engine interventions to promote safer ranking algorithms :contentReference[oaicite:15]{index=15}.
-- **SegSub** – Code and notebooks for evaluating robustness to knowledge conflicts in vision-language models :contentReference[oaicite:13]{index=13}.
+- **Detection-and-Discovery-of-Misinformation-Sources** – Classifier development using SEO and webgraph data.
+- **Misinformation-Resilient-Search-Rankings** – Designing search engine interventions to promote safer ranking algorithms.
+- **SegSub** – Code and notebooks for evaluating robustness to knowledge conflicts in vision-language models.
 
 ##  Contact & Connect
 
