@@ -7,9 +7,16 @@ I maintain and contribute to several repositories focused on developing tools an
 - **Misinformation-Resilient-Search-Rankings** – Designing search engine interventions to promote safer ranking algorithms.
 - **SegSub** – Code and notebooks for evaluating robustness to knowledge conflicts in vision-language models.
 
+In my spare time, I'm also a hobbyist gamedev. Nothing to show for it yet though... all prototype and no polish!
+I did cut my teeth writing [my own bare bones graphics engine](https://github.com/PeterCarragher/3D_OpenGL_Engine).
+That project landed me my first job writing GPU kernels and graphical demos (n-body, FFT-based ocean waves, and above all else, rotating cubes) for a hardware acceleration library built on top of OpenCL.
+I also worked on the AR/VR team at Meta (before it was Meta), where I built rendering tools for the (discontinued) Spark AR platform. C'est la vie!
+
+While at Meta, I transitioned away from graphics development and into trust and safety, where I now focus my research.
+
 ##  Contact & Connect
 
-Let’s collaborate! I’m open to discussions on academic life, research, and most importantly, Arsenal Football Club.
+Let’s collaborate! I’m open to discussions on research, gamedev, and most importantly, Arsenal Football Club.
 
 - **Email**: [petercarragher@cmu.edu](mailto:petercarragher@cmu.edu)  
 - **Website**: [petercarragher.com](https://petercarragher.com)  
